@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: akonstan <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: akonstan <akonstan@student.42warsaw.pl>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/16 16:51:10 by akonstan          #+#    #+#             */
-/*   Updated: 2026/02/16 16:51:11 by akonstan         ###   ########.fr       */
+/*   Updated: 2026/12/30 16:19:08 by akonstan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ int	main(int argc, char *argv[])
 	ft_bzero(&game, sizeof (game));
 	set_scene_data(&game, argv[1]);
 	set_map_data(&(game.map));
-	if (!(&game.map) || !validate_map(&(game.map)))
+	if (!validate_map(&(game.map)))
 	{
 		printf("Error\nIVALID MAP\n");
 		clean_game_data(&game);
